@@ -1,4 +1,4 @@
-# ALU, Register, and PicoComputer CPU Design (Verilog)
+# PicoComputer CPU Design (Verilog)
 
 ## Overview
 This project implements a hardware system in Verilog HDL consisting of a combinational Arithmetic Logic Unit (ALU), a sequential register module, and a simplified CPU based on the picoComputer architecture. The system is designed as part of a university digital design assignment and demonstrates both combinational and sequential logic design, as well as CPU-level integration.
